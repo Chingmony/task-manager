@@ -1,0 +1,4 @@
+# Only send what the multi-stage build needs (pom.xml + src) to the Docker build context
+*
+!pom.xml
+!src/
