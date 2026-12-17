@@ -27,8 +27,8 @@ WORKDIR /app
 # Copy the generated .jar from the build stage
 COPY --from=build /app/target/*.jar app.jar
 
-# The Spring Boot app listens on port 8080 (server.port in application.properties)
-EXPOSE 8080
+# The Spring Boot app listens on port 9000 (server.port in application.properties)
+EXPOSE 9000
 
 # Specify the command to run your application
 ENTRYPOINT ["java", "-jar", "app.jar"]
